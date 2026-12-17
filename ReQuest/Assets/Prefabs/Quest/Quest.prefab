@@ -274,7 +274,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: The starting quest
+  m_text: Beginners Quest
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -863,7 +863,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7eb527e709d7ba545948bb70a17b37ab, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::QuestFunction
-  quests: {fileID: 11400000, guid: d8669710ca72e1f4ca9f7491329e8065, type: 2}
+  questPresenter: {fileID: 9044289643321058930}
+  quest: {fileID: 11400000, guid: 4416df9d7b61912438482978d65b7c2c, type: 2}
   adventurers: {fileID: 11400000, guid: 1f05fb8c6603b484c825daae4e38d584, type: 2}
 --- !u!1 &5493526514235807047
 GameObject:

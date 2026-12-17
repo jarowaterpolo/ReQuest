@@ -4,5 +4,6 @@ using System;
 public class Reward
 {
     public Resource resource;
-    public int amount;
+    public int minAmount;
+    public int maxAmount;
 }

@@ -92,6 +92,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7400020294186912168, guid: eac000d02ea56c644a204017f7f6df0d, type: 3}
+      propertyPath: quest
+      value: 
+      objectReference: {fileID: 11400000, guid: aa7e3fba93f9d3d4cb360f5de007a28f, type: 2}
     - target: {fileID: 9044289643321058930, guid: eac000d02ea56c644a204017f7f6df0d, type: 3}
       propertyPath: quest
       value: 

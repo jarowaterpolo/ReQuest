@@ -4,7 +4,9 @@ using UnityEngine;
 public class QuestFunction : MonoBehaviour
 {
     [SerializeField]
-    private Quest quests;
+    private QuestPresenter questPresenter;
+    [SerializeField]
+    private Quest quest;
     [SerializeField]
     private Resource adventurers;
 
@@ -20,15 +22,16 @@ public class QuestFunction : MonoBehaviour
 
     private IEnumerator RunQuest()
     {
-        Debug.Log($"an adventurer started the {quests.QuestName} and will be busy with it for {quests.QuestDuration} seconds");
-        yield return new WaitForSeconds(quests.QuestDuration);
+        Debug.Log($"an adventurer started the {quest.QuestName} and will be busy with it for {quest.QuestDuration} seconds");
+        yield return new WaitForSeconds(quest.QuestDuration);
 
         var randomNum = Random.Range(0, 100);
-        if (randomNum >= quests.DieChance)
+        if (randomNum >= quest.DieChance)
         {
             adventurers.value++;
+            quest.GetReward();
         }
-        quests.GetReward();
         //Debug.Log("quest done");
+        Destroy(questPresenter.gameObject);
     }
 }

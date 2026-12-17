@@ -24,7 +24,7 @@ public class QuestPresenter : MonoBehaviour
             foreach (var reward in resourcePile.rewards)
             {
                 var resourceStr = reward.resource.ToString().Replace(" (Resource)", "");
-                rewards += $"{resourceStr} x{reward.amount}, ";
+                rewards += $"{resourceStr} x{reward.minAmount}-{reward.maxAmount}, ";
             }
 
             //Debug.Log($"reward text = {rewards}");

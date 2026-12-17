@@ -12,14 +12,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4e1b5968bd66c1244973be19957cea1d, type: 3}
   m_Name: TestQuest
   m_EditorClassIdentifier: Assembly-CSharp::Quest
-  questName: The starting quest
+  questName: Average Quest
   resourceRewardPiles:
   - {fileID: 11400000, guid: 67e28f537475b6a4c9ef2c0daf224efd, type: 2}
   - {fileID: 11400000, guid: 99104961dbd71404a9dd05e3408148a1, type: 2}
-  dieChance: 33
+  - {fileID: 11400000, guid: ed70a8e9b36ecda4da7ccc6a45acc349, type: 2}
+  dieChance: 15
   questDuration: 1
   rarityChances:
     legendaryChance: 0
     epicChance: 0
-    rareChance: 0
-    uncommonChance: 70
+    rareChance: 10
+    uncommonChance: 40
